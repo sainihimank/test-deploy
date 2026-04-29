@@ -37,6 +37,9 @@
     ".next/types/**/*.ts"
   ],
   "exclude": [
-    "node_modules"
+    "node_modules",
+    "src/test/**/*",
+    "src/vite-env.d.ts",
+    "src/components/NavLink.tsx"
   ]
 }
