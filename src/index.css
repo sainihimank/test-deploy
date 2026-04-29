@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222 33% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 33% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 33% 12%;
+
+    /* Accredian blue */
+    --primary: 217 91% 55%;
+    --primary-foreground: 0 0% 100%;
+    --primary-soft: 214 100% 96%;
+    --primary-glow: 217 91% 65%;
+
+    --secondary: 214 100% 97%;
+    --secondary-foreground: 217 91% 35%;
+
+    --muted: 210 40% 96.5%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 214 100% 96%;
+    --accent-foreground: 217 91% 35%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 217 91% 55%;
+
+    --radius: 0.75rem;
+
+    --hero-bg: 210 40% 98%;
+    --section-alt: 210 40% 98.5%;
+
+    --shadow-card: 0 4px 20px -4px hsl(217 91% 55% / 0.08);
+    --shadow-soft: 0 2px 12px -2px hsl(220 30% 20% / 0.06);
+    --shadow-elevated: 0 12px 40px -12px hsl(217 91% 55% / 0.18);
+
+    --gradient-hero: linear-gradient(135deg, hsl(214 100% 97%), hsl(214 100% 94%));
+    --gradient-blue: linear-gradient(135deg, hsl(217 91% 55%), hsl(220 91% 48%));
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@layer components {
+  .img-placeholder {
+    @apply flex items-center justify-center bg-muted text-muted-foreground text-xs uppercase tracking-wider border border-dashed border-border rounded-lg;
+  }
+}
